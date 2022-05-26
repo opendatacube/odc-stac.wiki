@@ -13,6 +13,7 @@ Version `0.3.0rc1` is available
 - This is probably last pre-release before `0.3.0`
 - Much smaller set of dependencies (no `datacube` and all it's libraries), uses [odc-geo](https://odc-geo.readthedocs.io/) for geometry types
 - Supports data loading into arbitrary [GeoBox](https://odc-geo.readthedocs.io/en/latest/intro-geobox.html) (generate rotated images)
+  - See [[Generating Rotated Images to Save Space]]
 - Supports local multi-threading without Dask (can fill your memory with data almost to 100%)
 - Can use `tqdm` for progress reporting when loading without Dask
 
@@ -20,6 +21,7 @@ Version `0.3.0rc1` is available
 
 This section is for links to code samples either within this wiki or external.
 
+- [[Generating Rotated Images to Save Space]]
 
 # Recipes
 
