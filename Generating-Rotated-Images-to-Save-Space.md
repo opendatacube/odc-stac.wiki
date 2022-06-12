@@ -2,7 +2,7 @@ Image below shows NIR band of Lansat8 captured on 2021-07-01 displayed in QGIS.
 
 ![screenshot-qgis-ls8-nir-rotated-30m](https://user-images.githubusercontent.com/1428024/170399390-abee9d46-4a87-44cb-9d23-c62c7717b575.png)
 
-This image was loaded using STAC metadata with `odc-stac==0.3.0rc1`. Exact query shown below:
+This image was loaded using STAC metadata with `odc-stac==0.3.0`. Exact query shown below:
 
 ```python
 catalog = pystac_client.Client.open("https://planetarycomputer.microsoft.com/api/stac/v1")
@@ -35,7 +35,7 @@ gbox = Affine.rotation(-a) * GeoBox.from_geopolygon(
 Full code of the script is in [docs/samples/save-cog-from-stac.py](https://github.com/opendatacube/odc-stac/blob/c0cb7096de38632c333caabe59da7a9e0cf33c9e/docs/samples/save-cog-from-stac.py). You can run it on [Planetary Computer](https://planetarycomputer.microsoft.com/) or *"at home"*, although I'd recommend reducing resolution if running outside of Azure cloud.
 
 ```bash
-pip install odc-stac==0.3.0rc1
+pip install odc-stac==0.3.0
 wget https://raw.githubusercontent.com/opendatacube/odc-stac/c0cb7096de38632c333caabe59da7a9e0cf33c9e/docs/samples/save-cog-from-stac.py
 python save-cog-from-stac.py
 ```
